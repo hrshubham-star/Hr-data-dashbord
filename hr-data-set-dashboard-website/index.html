@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Data Set Dashboard</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<nav><strong>HR Analytics</strong><a href="#dashboard">Dashboard</a><a href="#about">About</a><a href="#presentation">Presentation notes</a></nav>
+<div class="hero-copy"><span>DATA ANALYTICS PROJECT</span><h1>HR Data Set Dashboard</h1>
+<p>Exploring employee income, job experience, current-role tenure, marital status and country regions.</p>
+<a class="button" href="#dashboard">Explore dashboard</a></div>
+</header>
+<main>
+<section class="intro" id="about"><h2>Project overview</h2>
+<p>This project uses IBM Cognos Analytics visualizations to summarize employee data. The charts compare income and experience measures across employee groups and geographic regions.</p>
+<div class="stats"><div><b>5</b><small>Dashboard visuals</small></div><div><b>HR</b><small>Analytics topic</small></div><div><b>IBM Cognos</b><small>Visualization tool</small></div></div></section>
+<section id="dashboard"><div class="section-title"><span>DASHBOARD</span><h2>Explore the visualizations</h2><p>Each chart is followed by a short explanation to help present the project.</p></div>
+<article class="chart"><h3>1. Job Experience and Monthly Income by Years in Current Role</h3>
+<img src="images/chart1.png" alt="Job experience and monthly income by years in current role">
+<p><b>Explanation:</b> Purple columns show the sum of MonthlyIncome and the blue line shows the sum of Job Experience for each YearsInCurrentRole value. This helps compare how the two totals vary across current-role tenure.</p></article>
+<article class="chart"><h3>2. Monthly Income and Years in Current Role by Marital Status</h3>
+<img src="images/chart2.png" alt="Monthly income and years in current role by marital status">
+<p><b>Explanation:</b> This chart compares total MonthlyIncome and total YearsInCurrentRole across marital-status categories. It helps compare the group totals for Married, Single, Divorced and records with no value.</p></article>
+<article class="chart"><h3>3. Job Experience and Monthly Income for Country Regions</h3>
+<img src="images/chart3.png" alt="Maps showing job experience and monthly income by country region">
+<p><b>Explanation:</b> The maps show geographic patterns for Job Experience and MonthlyIncome across country regions. Colour scales indicate the displayed measure ranges. The map shows differences between regions but does not explain their causes.</p></article>
+<article class="chart"><h3>4. Marital Status Coloured by Monthly Income and Sized by Job Experience</h3>
+<img src="images/chart4.png" alt="Bubble chart of marital status, monthly income and job experience">
+<p><b>Explanation:</b> Each bubble represents a marital-status group. Colour represents MonthlyIncome and bubble size represents Job Experience, making it easier to compare the groups visually.</p></article>
+<article class="chart"><h3>5. Monthly Income – Predictive Strength and Driver Groups</h3>
+<img src="images/chart5.png" alt="Monthly income predictive strength view">
+<p><b>Explanation:</b> This view places the displayed groups—1 Driver, 2 Drivers and Combination—along a predictive-strength scale. The screenshot does not identify the underlying drivers or provide a model-accuracy score, so those details should not be assumed.</p></article>
+</section>
+<section class="intro" id="presentation"><h2>How to explain this project to your teacher</h2><ol>
+<li>Introduce it as an exploration of employee data using IBM Cognos Analytics.</li>
+<li>For each chart, explain its title, measures, axes and legend.</li>
+<li>Describe only patterns that are visible in the chart.</li>
+<li>Remember that totals are aggregated values and a relationship in a chart does not prove cause and effect.</li>
+</ol></section></main><footer>HR Data Set Dashboard · Student analytics project</footer>
+</body></html>
